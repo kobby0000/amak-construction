@@ -1,0 +1,151 @@
+
+#reviews_main {
+    padding-bottom: 3rem;
+}
+
+.reviews_showcase_wrapper {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.6)), url('/happy-clients.jpg')no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.reviews_showcase_wrapper .speak {
+    font-size: 4rem;
+    color: var(--secondary-color);
+}
+
+.reviews_showcase_wrapper h1 {
+    color: var(--white-color);
+    font-family: var(--lato-font);
+    margin-bottom: 1rem;
+}
+
+.reviews_showcase_wrapper a {
+    font-size: 1.7rem;
+    color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.reviews_showcase_wrapper a span {
+    color: var(--primary-color);
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.reviews_showcase_wrapper a:hover,
+.reviews_showcase_wrapper a:focus {
+    color: var(--white-color);
+    opacity: .8;
+}
+
+.reviews_showcase_wrapper a:hover span,
+.reviews_showcase_wrapper a:focus span {
+    color: var(--secondary-color);
+}
+
+
+#reviews_main {
+    min-height: 100vh;
+    background: url('/public/whitebgtwo.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#reviews_main > h2 {
+    font-family: var(--playball-font);
+    color: var(--secondary-color);
+    text-align: center;
+}
+
+#reviews_main > p {
+    max-width: 500px;
+    margin-bottom: 2rem;
+    padding-top: .5rem;
+    text-align: center;
+}
+
+.reviews_main_wrapper {
+    padding: 2rem 2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.reviews_main_wrapper img {
+    border-radius: 5px;
+    max-width: 200px;
+    transition: var(--transition);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+}
+
+.reviews_main_wrapper img:nth-child(even) {
+    margin-left: 5rem;
+}
+
+.reviews_main_wrapper img:hover {
+    transform: scale(2.5);
+    align-self: center;
+    justify-self: center;
+}
+
+
+
+
+/* ============ MEDIA QUERIES ============ */
+@media screen and (max-width: 600px) {
+    #reviews_main {
+    padding-bottom: 0;
+}
+
+    .reviews_showcase_wrapper {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.6)), url('/happy-clients.jpg')no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* gap: 0rem; */
+    text-align: center;
+}
+
+.reviews_showcase_wrapper .speak {
+    font-size: 4rem;
+}
+
+.reviews_showcase_wrapper h1 {
+    font-size: 2.5rem;
+    max-width: 90%;
+}
+
+.reviews_showcase_wrapper a {
+    font-size: 1.5rem;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0;
+    max-width: 90%;
+}
+
+    #reviews_main > p {
+        margin-bottom: 1rem;
+        max-width: 90%;
+    }
+}

@@ -1,0 +1,94 @@
+.accordion_container {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  contain: layout;
+}
+
+.accordion_item {
+  /* border: 1px solid #e0e0e0; */
+  border-radius: 10px;
+  margin-bottom: 0px;
+  background-color: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.accordion_item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.accordion_header {
+  width: 100%;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--green-color);
+  transition: all 0.3s ease;
+  text-align: left;
+  outline: none;
+}
+
+.accordion_header:focus {
+  outline: none;
+}
+
+.accordion_header:hover {
+  background-color: #f8f9fa;
+}
+
+.accordion_header.active {
+  background-color: hsl(220, 100%, 97%);
+  color: var(--green-color);
+  /* border-bottom: 2px solid #4a90e2; */
+  outline: 0;
+  border: 0;
+}
+
+.accordion_title {
+  flex: 1;
+  margin: 0;
+}
+
+.accordion_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: var(--green-color);
+  margin-left: 12px;
+  flex-shrink: 0;
+}
+
+.accordion_content_wrapper {
+  overflow: hidden;
+}
+
+.accordion_content {
+  padding: 16px 20px;
+  color: var(--text-color);
+  font-size: 15px;
+  line-height: 1.6;
+  background-color: #fafbfc;
+  border-top: 1px solid #e0e0e0;
+}
+
+.accordion_content p {
+  margin: 0;
+}
+
+.accordion_content p:not(:last-child) {
+  margin-bottom: 12px;
+}
+
+/* Multiple item styling for better spacing */
+.accordion_container .accordion_item + .accordion_item {
+  margin-top: 12px;
+}

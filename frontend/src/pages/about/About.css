@@ -1,0 +1,149 @@
+.about_showcase_wrapper {
+    min-height: 100vh;
+    background: linear-gradient(0deg, rgba(6, 64, 43, .3), rgba(6, 64, 43, .6), rgba(6, 64, 43, 1)), url('/image15.jpg')no-repeat center center/cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.about_showcase_wrapper .heading {
+    max-width: 600px;
+    text-align: center;
+}
+
+.about_showcase_wrapper .heading h1 {
+    margin: 1rem auto;
+}
+
+.about_showcase_wrapper h1 {
+    color: var(--white-color);
+}
+
+.about_showcase_wrapper .oval {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    background: rgba(8, 87, 60, 0.9);
+    background: #fff;
+    border-radius: 50% 50% 0 0;
+    box-shadow: var(--box-shadow);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    animation: float 1s ease-in-out;
+    z-index: 2;
+}
+
+
+@keyframes float {
+    0% {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+
+
+/* ============ SECTION: ABOUT_STORY============ */
+
+.about_story_wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    margin: 5rem auto;
+}
+
+.about_story_wrapper .left {
+    flex: 1;
+}
+
+.about_story_wrapper .left h2 {
+    margin-bottom: 1rem;
+    margin-top: .5rem;
+    color: var(--primary-color);
+}
+
+.about_story_wrapper .right {
+    flex: 1;
+    position: relative;
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+}
+
+.about_story_wrapper .right img {
+    height: 400px;
+}
+
+.about_story_wrapper .right .text_content {
+    background: rgb(0, 0, 0);
+    color: var(--white-color);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+}
+
+.about_story_wrapper .right .socials {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--white-color);
+    padding: 10px 6px ;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+
+.about_story_wrapper .right .socials a {
+    color: var(--green-color);
+    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.about_story_wrapper .right .socials a:hover, 
+.about_story_wrapper .right .socials a:focus {
+    opacity: 0.8;
+}
+
+
+
+/* ============ SECTION: ABOUT_BELIEFS============ */
+
+#about_beliefs {
+    background: linear-gradient(0deg, rgba(0, 0,0, .3), rgba(0, 0, 0, .6), rgba(6, 64, 43, 1)), url('/image15.jpg')no-repeat center center/cover;
+    background-attachment: fixed;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.about_beliefs_wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    gap: 2rem;
+    margin: 5rem auto;
+}
+
+
+
+/* ========== MEDIA QUERIES ============ */
+@media (max-width: 600px) {}

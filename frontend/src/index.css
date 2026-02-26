@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playball&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  --lato-font: 'Lato', sans-serif;
+  --playball-font: 'Playball', cursive;
+  --playfair-font: 'Playfair', serif;
+  --primary-color: #0A2540;
+  --secondary-color: #1E293B;
+  --light-blue: #60A5FA;
+  --lemon-green: #8be918;
+  --green-color: #06402B;
+  --black-color: #1a1a1a;
+  --white-color: #F8FAFC;
+  --gray-color: #f4f4f4;
+  --transition: all 0.3s ease-in-out;
+  --box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;
+}
+
+:root {
+  scroll-behavior: smooth;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  /* background-color: #242424; */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body{
+  font-family: var(--lato-font);
+  color: var(--black-color);
+}
+
+a {
+  /* font-family: var(--lato-font); */
+  font-weight: 300;
+  color: #ffff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+
+h1,h2,h3,h4,h5,h6 {
+  /* font-family: var(--playfair-font); */
+  font-size: 2.7rem;
+  line-height: 1.1;
+}
+
+p {
+  font-family: var(--lato-font);
+  font-weight: 300;
+  font-size: 14px;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+.btn {
+  padding: .6rem 1.5rem;
+  border-radius: 100vw;
+  background: var(--primary-color);
+  transition: var(--transition);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  object-fit: cover;
+  object-position: center;
+  width: 100%;  
+}
+
+.container {
+  max-width: 90%;
+  margin: auto;
+}
+
+.text_center {
+  text-align: center;
+}
+
+.head_tag {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--light-blue);
+  font-weight: 500;
+  font-family: var(--playball-font);
+}
+
+.showcase_tag {
+  color: #d5d3d3;
+    /* color: #8be918; */
+    background: rgba(255, 255, 255, 0.2);
+    padding: 7px 15px;
+    /* color: var(--primary-color); */
+    letter-spacing: 2px;
+    font-family: var(--playball-font);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-radius: 100vw;
+}
+
+.prevent-video-controls video::-webkit-media-controls,
+.prevent-video-controls video::-webkit-media-controls-panel {
+  display: none !important;
+}
+
+

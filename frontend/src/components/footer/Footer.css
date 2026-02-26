@@ -1,0 +1,114 @@
+#footer {
+    background: var(--black-color);
+    color: #fff;
+    padding: 2rem 0;
+}
+
+.footer_wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    /* justify-content: center; */
+    gap: 2rem;
+    padding-bottom: 1rem;
+}
+
+.footer_wrapper .title {
+    font-size: 1.2rem;
+    font-family: var(--playfair-font);
+    font-weight: 500;
+}
+
+.footer_wrapper .left {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer_wrapper .left .icon {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    color: rgb(187, 187, 187);
+}
+
+.footer_wrapper .left .icon:hover,
+.footer_wrapper .left .icon:focus {
+    color: var(--primary-color);
+}
+
+
+.footer_wrapper .links,
+.footer_wrapper .contact {
+    flex: 1;
+}
+
+.footer_wrapper .left .logo {
+    width: 70px;
+}
+
+.footer_wrapper .links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+}
+
+.footer_wrapper ul a {
+    font-family: var(--lato-font);
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.footer_wrapper ul a:hover {
+    color: var(--primary-color);
+}
+
+.footer_wrapper .contact .content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    font-family: var(--lato-font);
+    font-size: 14px;
+}
+
+.footer_wrapper .contact a:hover,
+.footer_wrapper .contact:focus {
+    color: var(--primary-color);
+}
+
+.footer_wrapper .contact .content .phone,
+.footer_wrapper .contact .content .address {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 6px;
+}
+
+.footer_wrapper .contact .content .phone .icon,
+.footer_wrapper .contact .content .address .icon {
+    font-size: 1rem;
+
+}
+
+#footer .bottom_wrapper {
+    padding: 1rem 0;
+    border-top: 1px solid gray;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+/* ============ MEDIA QUERIES ============ */
+@media screen  and (max-width: 600px) {
+    #footer {
+        height: auto;
+    }
+    
+    .footer_wrapper {
+        flex-direction: column;
+        height: auto;
+    }
+}

@@ -1,0 +1,62 @@
+#opening {
+    background: url('/public/whitebgtwo.jpg')no-repeat center center/cover;
+}
+
+.opening_wrapper {
+    max-width: 800px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    color: var(--white-color);
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    background: var(--secondary-color);
+    /* border-radius: 10px; */
+}
+
+.opening_wrapper .time,
+.opening_wrapper .days,
+.opening_wrapper .location {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 1rem;
+    flex: 1;
+}
+
+.opening_wrapper .time,
+.opening_wrapper .days {
+    border-right: 1px solid rgba(146, 146, 146, .6);
+}
+
+.opening_wrapper .heading {
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-align: left;
+     padding-bottom: 5px;
+}
+
+.opening_wrapper .heading .icon {
+    margin-right: 4px;
+    font-size: 1rem;
+}
+
+
+.opening_wrapper .address {
+    max-width: 300px;
+}
+
+
+
+/* ============ MEDIA QUERIES ============ */
+@media screen and (max-width: 600px) {
+    .opening_wrapper {
+        flex-direction: column;
+        max-width: fit-content;
+        padding: 2rem;
+    }
+
+    .opening_wrapper .time,
+    .opening_wrapper .days {
+        border-right: none;
+    }
+}
